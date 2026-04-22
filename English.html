@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+ 
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>SmartOps</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="/Users/soso/NetBeansProjects/our project/public_html/assets/img/smartops logo.png" rel="icon">
+  <link href="/Users/soso/NetBeansProjects/our project/public_html/assets/img/smartops logo.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100;0,14..32,200;0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,100;1,14..32,200;1,14..32,300;1,14..32,400;1,14..32,500;1,14..32,600;1,14..32,700;1,14..32,800;1,14..32,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-lg-0">
+        <img src="assets/img/شعار-المؤسسة-العامة-للتدريب-التقني-والمهني-1.png" alt="Logo" style="max-width: 200px; height: auto;">
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home<br></a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#features">Our Goals</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#stats">Stats</a></li>
+          <li><a href="#profit-model">Profit Model</a></li>
+           <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#about">Get Started</a>
+      <a class="cart-icon" href="#profit-model"><i class="bi bi-cart3"></i><span class="cart-count">0</span></a>
+
+    </div>
+  </header>
+
+  <!-- Shopping Cart Modal -->
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-modal-content">
+      <div class="cart-modal-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-modal-body">
+        <div id="cartItems" class="cart-items-list">
+          <p class="empty-cart">Your cart is empty</p>
+        </div>
+      </div>
+      <div class="cart-modal-footer">
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal:</span>
+            <span id="subtotal">SAR 0</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total:</span>
+            <span id="total">SAR 0</span>
+          </div>
+        </div>
+        <button class="btn btn-warning w-100 checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Modal Overlay -->
+  <div id="cartOverlay" class="cart-modal-overlay"></div>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/business-people-board-room-meeting.jpg" alt="" data-aos="fade-in">
+
+      <div class="container">
+
+        <div class="row justify-content-center text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-xl-6 col-lg-8">
+            <h2>SmartOps<span>.</span></h2>
+            <p> A team of talented digital marketers</p>
+            
+          </div>
+        </div>
+
+        <div class="row gy-4 mt-5 justify-content-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon-box">
+              <i class="bi bi-binoculars"></i>
+              <h3><a href="">Inventory</a></h3>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon-box">
+              <i class="bi bi-bullseye"></i>
+              <h3><a href="">Customer Management</a></h3>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="icon-box">
+              <i class="bi bi-fullscreen-exit"></i>
+              <h3><a href="">Sales</a></h3>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="600">
+            <div class="icon-box">
+              <i class="bi bi-card-list"></i>
+              <h3><a href="">Accounting</a></h3>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="700">
+            <div class="icon-box">
+              <i class="bi bi-gem"></i>
+              <h3><a href="">Human Resources</a></h3>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-6 order-1 order-lg-2">
+            <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/picture1.jpg" class="img-fluid" alt="" style="margin-top: 60px;">
+          </div>
+          <div class="col-lg-6 order-2 order-lg-1 content">
+            <h3>About SmartOps</h3>
+            <p class="fst-italic">
+              Here are main things you need to know about SmartOps for your business:
+            </p>
+            <p>
+              SmartOps is a platform for entrepreneurs that transforms business ideas from mere concepts into a fully functional operational system. </p>
+
+            <ul>
+              <li><i class="bi bi-check2-all"></i> <span>1. Smart Automation: Simply input your idea, and the platform generates an intelligent
+"Task List" and a real-time execution timeline to eliminate planning confusion.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>2.Intelligent Dashboard: Monitors expenses, resources, and profits, providing proactive alerts to prevent errors before they occur.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>3. Ready-to-Use Library: Provides ready-made legal, financial, and technical templates tailored to your specific project (e.g., tech startups or sustainability ventures).</span></li>
+            </ul>
+            <p>
+              The Ultimate Goal: To reduce costs for early-stage entrepreneurs and accelerate their time-to-market.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/clients/client-1.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-2.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-3.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-4.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-5.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-6.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-7.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-8.png" class="img-fluid" alt=""></div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="features-image col-lg-6" data-aos="fade-up" data-aos-delay="100"><img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/picture2.jpg" alt=""></div>
+          <div class="col-lg-6">
+
+            <div class="features-item d-flex ps-0 ps-lg-3 pt-4 pt-lg-0" data-aos="fade-up" data-aos-delay="200">
+              <i class="bi bi-archive flex-shrink-0"></i>
+              <div>
+                <h4>Task Execution</h4>
+                <p>We provide fast and efficient solutions to get your work done with high quality.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+            <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-basket flex-shrink-0"></i>
+              <div>
+                <h4>Premium Services</h4>
+                <p>We deliver professional services that meet your needs with precision.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+            <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-broadcast flex-shrink-0"></i>
+              <div>
+                <h4>Continuous Support</h4>
+                <p>We support you every step of the way to ensure the best results.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+            <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-camera-reels flex-shrink-0"></i>
+              <div>
+                <h4>Reliable Results</h4>
+                <p>We help you achieve effective outcomes that drive growth and success.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Features Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>Check our Services</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-activity"></i>
+              </div>
+              <a href="service-details.html" class="stretched-link">
+                <h3>Integrated Feasibility Studies</h3>
+              </a>
+              <p>Accurate financial and market analysis to ensure the success of your project before launch and to reduce potential risks.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-broadcast"></i>
+              </div>
+              <a href="service-details.html" class="stretched-link">
+                <h3>Marketing Plans Development</h3>
+              </a>
+              <p>Designing specialized digital and promotional marketing strategies to reach the target audience.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-easel"></i>
+              </div>
+              <a href="service-details.html" class="stretched-link">
+                <h3>Financial Analysis and Funding</h3>
+              </a>
+              <p>Assistance in cost estimation, cash flow management, and connecting you with appropriate funding sources.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-bounding-box-circles"></i>
+              </div>
+              <a href="service-details.html" class="stretched-link">
+                <h3>Management and Organizational Consulting</h3>
+              </a>
+              <p>Professional guidance to improve internal operations and increase the operational efficiency of your team.</p>
+              <a href="service-details.html" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-calendar4-week"></i>
+              </div>
+              <a href="service-details.html" class="stretched-link">
+                <h3>Company Formation and Registration</h3>
+              </a>
+              <p>Full support in legal and administrative procedures to register your entity and ensure compliance with regulations.</p>
+              <a href="service-details.html" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-chat-square-text"></i>
+              </div>
+              <a href="service-details.html" class="stretched-link">
+                <h3> Brand Identity Development</h3>
+              </a>
+              <p>Building a strong brand that reflects your project's values and leaves a lasting impression on your customers.</p>
+              <a href="service-details.html" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <img src="assets/img/cta-bg.jpg" alt="">
+
+      <div class="container">
+        <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-10">
+            <div class="text-center">
+              <h3>Call To Action</h3>
+              <p>Join 40K+ Businesses Already Growing With SmartOps! <br>
+                Business and technology enablers for every business to thrive. </p>
+              <a class="cta-btn" href="#">Call To Action</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 align-items-center justify-content-between">
+
+          <div class="col-lg-5">
+            <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/WhatsApp Image 2026-04-21 at 1.04.19 PM.jpeg" alt="" class="img-fluid">
+          </div>
+
+          <div class="col-lg-6">
+
+            <h3 class="fw-bold fs-2 mb-3">Our Statistics</h3>
+            <p>
+              here are some of our statistics that show the success of our project and the satisfaction of our customers. We are proud to have achieved these results and we are committed to continuing to provide high-quality services to our clients.
+            </p>
+
+            <div class="row gy-4">
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-emoji-smile flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>Happy Clients</strong> <span>that we have</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-journal-richtext flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>Projects</strong> <span>that we have completed</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-headset flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>Hours Of Support</strong> <span>that we provide</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-people flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>Hard Workers</strong> <span>that we gladly have</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section dark-background">
+
+      <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                <h3>Saul Goodman</h3>
+                <h4>CEO </h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Amazing experience! The design is clean, user-friendly, and very easy to navigate. Everything works smoothly and looks well organized.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="public_html/assets/img/download (2).png" class="testimonial-img" alt="">
+                <h3>Sara Wilsson</h3>
+                <h4>Loyal Customer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Great project with a unique idea. The system is simple, clear, and works perfectly without any issues or complications.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="public_html/assets/img/download (2).png" class="testimonial-img" alt="">
+                <h3>Jena Karlis</h3>
+                <h4>Experienced Entrepreneur</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>I really liked how everything is simple and organized. The layout is clear, easy to understand, and comfortable to use.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                <h3>Matt Brandon</h3>
+                <h4>intermediate entrepreneur</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Fast, reliable, and professional service. Everything was smooth, well done, and I would definitely use it again.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                <h3>John Larson</h3>
+                <h4>New User</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Fast, reliable, and professional. I would definitely use it again.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+ <!-- Profit Model Section -->
+  <section id="Profit" class="profit Model Section"></section>
+    <section id="profit-model" class="profit-model section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Profit Model</h2>
+        <p>How to Make Money</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <!-- Individual Services -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="profit-card">
+              <h3>Individual Services</h3>
+              <p class="text-muted mb-3">Example of Suggested Prices</p>
+              <ul class="service-list">
+                <li>
+                  <span class="service-name">Simplified Feasibility Study</span>
+                  <span class="service-price">SAR 499-999</span>
+                </li>
+                <li>
+                  <span class="service-name">Company Profile</span>
+                  <span class="service-price">SAR 600</span>
+                </li>
+                <li>
+                  <span class="service-name">Monthly Marketing Plan</span>
+                  <span class="service-price">SAR 399</span>
+                </li>
+                <li>
+                  <span class="service-name">Social Media Management</span>
+                  <span class="service-price">SAR 900-1800/mo</span>
+                </li>
+                <li>
+                  <span class="service-name">Investor Presentation</span>
+                  <span class="service-price">SAR 499-899</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Monthly Packages -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="profit-card">
+              <h3>Monthly Packages</h3>
+              <p class="text-muted mb-3">Choose Your Plan</p>
+              
+              <div class="package-item mb-3" data-package="start" data-price="699">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h4 class="mb-0">Start Package</h4>
+                  <span class="badge bg-warning text-dark">SAR 699</span>
+                </div>
+                <p class="small text-muted mb-3">Perfect for beginners getting started</p>
+                <div class="payment-dropdown">
+                  <button class="btn btn-sm btn-outline-warning w-100 dropdown-toggle">Payment Method</button>
+                  <div class="payment-options">
+                    <button class="payment-option" data-method="apple-pay"><i class="bi bi-apple"></i> Apple Pay</button>
+                    <button class="payment-option" data-method="credit-card"><i class="bi bi-credit-card"></i> Credit Card</button>
+                    <button class="payment-option" data-method="bank-transfer"><i class="bi bi-bank"></i> Bank Transfer</button>
+                  </div>
+                </div>
+                <button class="btn btn-sm btn-warning w-100 mt-2 add-to-cart"><i class="bi bi-cart-plus"></i> Add to Cart</button>
+              </div>
+
+              <div class="package-item mb-3" data-package="professional" data-price="1299">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h4 class="mb-0">Professional Package</h4>
+                  <span class="badge bg-warning text-dark">SAR 1,299</span>
+                </div>
+                <p class="small text-muted mb-3">Ideal for growing businesses</p>
+                <div class="payment-dropdown">
+                  <button class="btn btn-sm btn-outline-warning w-100 dropdown-toggle">Payment Method</button>
+                  <div class="payment-options">
+                    <button class="payment-option" data-method="apple-pay"><i class="bi bi-apple"></i> Apple Pay</button>
+                    <button class="payment-option" data-method="credit-card"><i class="bi bi-credit-card"></i> Credit Card</button>
+                    <button class="payment-option" data-method="bank-transfer"><i class="bi bi-bank"></i> Bank Transfer</button>
+                  </div>
+                </div>
+                <button class="btn btn-sm btn-warning w-100 mt-2 add-to-cart"><i class="bi bi-cart-plus"></i> Add to Cart</button>
+              </div>
+
+              <div class="package-item" data-package="enterprise" data-price="0">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h4 class="mb-0">Enterprise Package</h4>
+                  <span class="badge bg-warning text-dark">Custom</span>
+                </div>
+                <p class="small text-muted mb-3">For established companies</p>
+                <div class="payment-dropdown">
+                  <button class="btn btn-sm btn-outline-warning w-100 dropdown-toggle">Payment Method</button>
+                  <div class="payment-options">
+                    <button class="payment-option" data-method="apple-pay"><i class="bi bi-apple"></i> Apple Pay</button>
+                    <button class="payment-option" data-method="credit-card"><i class="bi bi-credit-card"></i> Credit Card</button>
+                    <button class="payment-option" data-method="bank-transfer"><i class="bi bi-bank"></i> Bank Transfer</button>
+                  </div>
+                </div>
+                <button class="btn btn-sm btn-warning w-100 mt-2 add-to-cart"><i class="bi bi-cart-plus"></i> Add to Cart</button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Profit Model Section -->
+   <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>our Team</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/11111406.png" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Sarah Yousef</h4>
+                <span> <b>446105050</b></span>
+                <span>Web Developer</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+        </div>
+
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/11111406.png" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Hajar Naif</h4>
+                <span><b>445219761</b></span>
+                <span>Marketer</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/11111406.png" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Naseema Al-Aayed</h4>
+                <span><b>446180879</b></span>
+                <span>Analyst</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/11111406.png" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Maryam Al-Suliman</h4>
+                <span><b>445105065</b></span>
+                <span>Graphic designer</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/11111406.png" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Fatimah Al-mashhad</h4>
+                <span><b>445258755</b></span>
+                <span>Front-End Developer</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/11111406.png" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Haneen Al-atta</h4>
+                <span><b>445208969</b></span>
+                <span>Back-End Developer</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="/Users/soso/NetBeansProjects/our project/public_html/assets/img/11111406.png" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Zainab Al-Yousef</h4>
+                <span><b>446180284</b></span>
+                <span>Product Manager</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+      </div>
+    </section><!-- /Team Section -->
+
+   
+
+    <section id="contact" class="contact section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Contact Us</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="mb-4" data-aos="fade-up" data-aos-delay="200">
+           <iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3604.4586117441654!2d49.57925296089118!3d25.38945492398134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e3796fa31e121c9%3A0xd58557facdb5040!2z2KfZhNmD2YTZitipINin2YTYqtmC2YbZitipINin2YTYsdmC2YXZitipINmE2YTYqNmG2KfYqiDYqNin2YTYo9it2LPYp9ih!5e0!3m2!1sar!2ssa!4v1776835077909!5m2!1sar!2ssa"
+  width="100%"
+  height="400"
+  style="border:0;"
+  allowfullscreen=""
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+        </div><!-- End Google Maps -->
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>Digital Technical College for Girls in Al-Ahsa</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>+966 55 987 6543</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>isupport@SmartOps.com</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename"><i>SmartOps</i></span>
+            </a>
+            <div class="footer-contact pt-3">
+              <p>Al Noor Business Center</p>
+              <p>Riyadh,King Fahd Road, 12271</p>
+              <p class="mt-3"><strong>Phone:</strong> <span>+966 55 987 6543</span></p>
+              <p><strong>Email:</strong> <span>info@example.com</span></p>
+            </div>
+            <div class="social-links d-flex mt-4">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Home</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> About us</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Services</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Terms of service</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Privacy policy</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Web Design</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Web Development</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Product Management</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Marketing</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Graphic Design</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-12 footer-newsletter">
+            <h4>Our Newsletter</h4>
+            <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <div class="container text-center">
+         <span>All Rights Reserved</span></p>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+           Designed by Trainee <li><a href="#hero" class="active"><i><b>Sarah Yousef Al-Omair</b></i><br></a></li>
+          
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Cart and Payment Functionality -->
+  <script>
+    let cart = JSON.parse(localStorage.getItem('smartops-cart')) || [];
+    const cartModal = document.getElementById('cartModal');
+    const cartOverlay = document.getElementById('cartOverlay');
+    const cartIcon = document.querySelector('.cart-icon');
+    const closeCartBtn = document.querySelector('.close-cart');
+    const cartItemsContainer = document.getElementById('cartItems');
+    
+    // Update cart on page load
+    updateCartCount();
+    renderCart();
+    
+    // Cart Modal Controls
+    cartIcon.addEventListener('click', function(e) {
+      e.preventDefault();
+      openCart();
+    });
+    
+    closeCartBtn.addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+    
+    function openCart() {
+      cartModal.classList.add('show');
+      cartOverlay.classList.add('show');
+      renderCart();
+    }
+    
+    function closeCart() {
+      cartModal.classList.remove('show');
+      cartOverlay.classList.remove('show');
+    }
+    
+    // Render Cart Items
+    function renderCart() {
+      if (cart.length === 0) {
+        cartItemsContainer.innerHTML = '<p class="empty-cart">Your cart is empty</p>';
+      } else {
+        cartItemsContainer.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <div class="cart-item-name">
+              <span>${item.name}</span>
+              <span class="cart-item-price">SAR ${item.price}</span>
+            </div>
+            <div class="cart-item-details">
+              <span class="cart-item-method"><i class="bi bi-credit-card"></i> ${item.paymentMethod}</span>
+              <button class="remove-item" onclick="removeFromCart(${item.id})" title="Remove item"><i class="bi bi-trash"></i></button>
+            </div>
+          </div>
+        `).join('');
+      }
+      updateCartTotals();
+    }
+    
+    // Remove from Cart
+    function removeFromCart(itemId) {
+      cart = cart.filter(item => item.id !== itemId);
+      localStorage.setItem('smartops-cart', JSON.stringify(cart));
+      updateCartCount();
+      renderCart();
+    }
+    
+    // Update Cart Totals
+    function updateCartTotals() {
+      const subtotal = cart.reduce((sum, item) => sum + item.price, 0);
+      const total = subtotal; // Can add taxes/fees here
+      
+      document.getElementById('subtotal').textContent = `SAR ${subtotal.toFixed(0)}`;
+      document.getElementById('total').textContent = `SAR ${total.toFixed(0)}`;
+    }
+    
+    // Payment Dropdown Toggle
+    document.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+      toggle.addEventListener('click', function(e) {
+        e.preventDefault();
+        const paymentOptions = this.nextElementSibling;
+        const isOpen = paymentOptions.classList.contains('show');
+        
+        // Close all other dropdowns
+        document.querySelectorAll('.payment-options').forEach(opt => {
+          opt.classList.remove('show');
+        });
+        
+        // Toggle current dropdown
+        if (!isOpen) {
+          paymentOptions.classList.add('show');
+          this.setAttribute('aria-expanded', 'true');
+        } else {
+          paymentOptions.classList.remove('show');
+          this.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+    
+    // Payment Option Selection
+    document.querySelectorAll('.payment-option').forEach(option => {
+      option.addEventListener('click', function(e) {
+        e.preventDefault();
+        const method = this.dataset.method;
+        const paymentOptions = this.parentElement;
+        const packageItem = paymentOptions.closest('.package-item');
+        
+        // Close dropdown
+        paymentOptions.classList.remove('show');
+        
+        // Update button to show selected payment method
+        const toggle = paymentOptions.previousElementSibling;
+        const methodText = this.textContent.trim();
+        toggle.textContent = methodText;
+        toggle.setAttribute('aria-expanded', 'false');
+        
+        // Store selected payment method temporarily
+        packageItem.dataset.paymentMethod = method;
+      });
+    });
+    
+    // Add to Cart
+    document.querySelectorAll('.add-to-cart').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const packageItem = this.closest('.package-item');
+        const packageName = packageItem.querySelector('h4').textContent;
+        const price = packageItem.dataset.price;
+        const paymentMethod = packageItem.dataset.paymentMethod || 'Not Selected';
+        
+        // Add to cart
+        const cartItem = {
+          id: Date.now(),
+          name: packageName,
+          price: parseFloat(price),
+          paymentMethod: paymentMethod,
+          date: new Date().toLocaleDateString()
+        };
+        
+        cart.push(cartItem);
+        localStorage.setItem('smartops-cart', JSON.stringify(cart));
+        updateCartCount();
+        
+        // Animate button
+        this.innerHTML = '<i class="bi bi-check-circle"></i> Added to Cart';
+        this.classList.add('btn-success');
+        this.classList.remove('btn-warning');
+        
+        setTimeout(() => {
+          this.innerHTML = '<i class="bi bi-cart-plus"></i> Add to Cart';
+          this.classList.remove('btn-success');
+          this.classList.add('btn-warning');
+        }, 2000);
+      });
+    });
+    
+    // Update Cart Count
+    function updateCartCount() {
+      const cartCount = document.querySelector('.cart-count');
+      if (cartCount) {
+        cartCount.textContent = cart.length;
+      }
+    }
+    
+    // Close dropdowns when clicking outside
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.payment-dropdown')) {
+        document.querySelectorAll('.payment-options').forEach(opt => {
+          opt.classList.remove('show');
+        });
+      }
+    });
+  </script>
+
+</body>
+
+</html>
